@@ -1,0 +1,4 @@
+.product-card img { height: 220px; object-fit: contain; }
+.product-card { transition: transform .2s, box-shadow .2s; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 .5rem 1rem rgba(0,0,0,.12); }
+.hero { background: linear-gradient(135deg, #212529, #495057); color: #fff; padding: 90px 0; }
